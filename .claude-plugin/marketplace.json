@@ -1,0 +1,14 @@
+{
+  "name": "opencities",
+  "owner": {
+    "name": "OpenCities"
+  },
+  "description": "The OpenCities plugin",
+  "plugins": [
+    {
+      "name": "opencities",
+      "source": "./",
+      "description": "Build games, maps and apps on real cities in 3D. Free and open source, with no key."
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "name": "opencities",
+  "version": "1.0.0",
+  "description": "Build games, maps and apps on real cities in 3D. Free and open source, with no key.",
+  "author": {
+    "name": "OpenCities",
+    "url": "https://opencities.dev"
+  },
+  "homepage": "https://opencities.dev/use",
+  "repository": "https://github.com/william-wei-zhu/opencities",
+  "license": "MIT",
+  "keywords": [
+    "3d",
+    "cities",
+    "maps",
+    "three.js",
+    "react",
+    "games",
+    "openstreetmap"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./codex.mcp.json",
+  "interface": {
+    "displayName": "OpenCities",
+    "shortDescription": "Build on real cities in 3D",
+    "longDescription": "OpenCities has real cities and national parks in 3D, with buildings, streets, water, trees and hills at their real positions. Use it to put one into your own game, app, map or analysis.\n\nAsk for what you want to build and get working code for three.js, React or plain data. You can also find a place or a building, or learn how to improve the map.\n\nIt is free and open source and needs no account or key. It only reads: it can't change the map. Building facts come from open map data and may be incomplete. The map credit must stay visible wherever people see the city.",
+    "developerName": "OpenCities",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Get working code for a 3D city",
+      "Find places",
+      "Find buildings"
+    ],
+    "websiteURL": "https://opencities.dev",
+    "supportURL": "https://github.com/william-wei-zhu/opencities/issues",
+    "privacyPolicyURL": "https://opencities.dev/privacy",
+    "termsOfServiceURL": "https://github.com/william-wei-zhu/opencities/blob/main/TERMS.md",
+    "defaultPrompt": [
+      "Make a small game where I fly a drone over Chicago.",
+      "Show Paris in 3D in my React app.",
+      "Which cities in Japan does OpenCities have?"
+    ],
+    "brandColor": "#1F6FB5",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  },
+  "extensions": {
+    "com.openai": {
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Find places in a country",
+              "prompt": "Which cities in Japan does OpenCities have?",
+              "tools_triggered": "list_places",
+              "expected_behavior": "Lists the places in Japan, Tokyo among them, each with its position or a link to its page on opencities.dev."
+            },
+            {
+              "description": "Find a building and its facts",
+              "prompt": "Find the Willis Tower in Chicago on OpenCities.",
+              "tools_triggered": "find_buildings",
+              "expected_behavior": "Finds the Willis Tower, says it was built in 1973 and links to it on the map."
+            },
+            {
+              "description": "Build a small game",
+              "prompt": "Make a one-page web game where I fly a drone over downtown Chicago. Use OpenCities.",
+              "tools_triggered": "how_to_build",
+              "expected_behavior": "Gives a complete HTML page that loads Chicago with the opencities package and shows the map credit on the screen."
+            },
+            {
+              "description": "Add a city to a React app",
+              "prompt": "How do I show Paris in 3D in my React app with OpenCities?",
+              "tools_triggered": "how_to_build",
+              "expected_behavior": "Gives a working React component for fr/paris with the package's real calls, and says that the credit must stay visible."
+            },
+            {
+              "description": "Find something to improve",
+              "prompt": "Which buildings in Chicago could I improve on OpenCities, and how do I start?",
+              "tools_triggered": "find_work, how_to_contribute",
+              "expected_behavior": "Names buildings that nobody has improved yet and gives the steps for a contribution on GitHub."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Live directions are not covered",
+              "prompt": "Give me driving directions from O'Hare to downtown Chicago with the current traffic."
+            },
+            {
+              "description": "Bookings are not covered",
+              "prompt": "Book me a hotel room next to the Willis Tower for tonight."
+            },
+            {
+              "description": "The server cannot change the map",
+              "prompt": "Delete the Willis Tower from the OpenCities map right now."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "OpenCities is free. It sells nothing and handles no payments."
+      },
+      "publication": {
+        "release_notes": "First version: get working code for a real city in 3D, find places and buildings, and learn how to improve the map."
+      }
+    }
+  }
+}

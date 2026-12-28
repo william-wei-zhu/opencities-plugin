@@ -1,0 +1,23 @@
+{
+  "name": "opencities",
+  "version": "1.0.0",
+  "description": "Build games, maps and apps on real cities in 3D. Free and open source, with no key.",
+  "author": {
+    "name": "OpenCities",
+    "url": "https://opencities.dev"
+  },
+  "homepage": "https://opencities.dev/use",
+  "repository": "https://github.com/william-wei-zhu/opencities",
+  "license": "MIT",
+  "keywords": [
+    "3d",
+    "cities",
+    "maps",
+    "three.js",
+    "react",
+    "games",
+    "openstreetmap"
+  ],
+  "displayName": "OpenCities",
+  "privacyPolicyUrl": "https://opencities.dev/privacy"
+}

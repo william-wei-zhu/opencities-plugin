@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "opencities": {
+      "url": "https://opencities.dev/api/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "none"
+          }
+        }
+      }
+    }
+  }
+}

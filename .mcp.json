@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "opencities": {
+      "type": "http",
+      "url": "https://opencities.dev/api/mcp"
+    }
+  }
+}
