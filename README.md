@@ -34,7 +34,7 @@ The plugin runs no programs and no hooks on your computer.
 
 ## What it sends
 
-When a tool is used, your app sends our server what it is looking for, such as the name of a city or building. The server uses it to answer and doesn't store it. More is on the [privacy page](https://opencities.dev/privacy).
+When a tool is used, your app sends our server what it is looking for, such as the name of a city or building. The server uses it to answer and doesn't store it. We only count which tools are used and which app connects. More is on the [privacy page](https://opencities.dev/privacy).
 
 The code that you get back uses the `opencities` package from npm, which loads the map files from OpenCities.
 
