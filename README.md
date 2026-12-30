@@ -15,14 +15,14 @@ In Claude Code:
 
 ```
 /plugin marketplace add william-wei-zhu/opencities-plugin
-/plugin install opencities@opencities
+/plugin install opencities-3d@opencities
 ```
 
 In Codex:
 
 ```
 codex plugin marketplace add william-wei-zhu/opencities-plugin
-codex plugin add opencities@opencities
+codex plugin add opencities-3d@opencities
 ```
 
 ## What is inside
