@@ -1,6 +1,6 @@
 {
   "name": "opencities-3d",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Build games, maps and apps on real cities in 3D. Free and open source, with no key.",
   "author": {
     "name": "OpenCities",
@@ -29,7 +29,8 @@
     "capabilities": [
       "Get working code for a 3D city",
       "Find places",
-      "Find buildings"
+      "Find buildings",
+      "Help improve the map"
     ],
     "websiteURL": "https://opencities.dev",
     "supportURL": "https://github.com/william-wei-zhu/opencities/issues",
@@ -38,7 +39,7 @@
     "defaultPrompt": [
       "Make a small game where I fly a drone over Chicago.",
       "Show Paris in 3D in my React app.",
-      "Which cities in Japan does OpenCities have?"
+      "Which buildings in Chicago could I improve on OpenCities?"
     ],
     "brandColor": "#1F6FB5",
     "composerIcon": "./assets/logo.png",

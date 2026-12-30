@@ -27,7 +27,7 @@ codex plugin add opencities-3d@opencities
 
 ## What is inside
 
-- **One skill,** `build-with-opencities`: the steps for building with a real city.
+- **Two skills:** `build-with-opencities` has the steps for building with a real city, and `contribute-to-opencities` the steps for improving the map itself.
 - **One connection,** to the OpenCities server at `https://opencities.dev/api/mcp`. Its five tools only read: how to build, list places, find buildings, find something to improve, and how to contribute.
 
 The plugin runs no programs and no hooks on your computer.
